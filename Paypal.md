@@ -3,4 +3,5 @@
 - Nhập các thông tin cần thiết như họ tên, business name, địa chỉ, passport, số đt, email 
 - Chọn cách accept paypal trong website: chọn option "Thêm button thanh toán tới website"
 - Thêm thông tin để tạo button thanh toán
-- Sau khi đăng ký tài khoản thành công có thể test thanh toán trong chế độ development trong sendbox , mặc định thì Paypal đã tạo 2 tài khoản test rồi: https://developer.paypal.com/developer/accounts
+- Sau khi đăng ký tài khoản thành công có thể test thanh toán trong chế độ development trong sendbox , mặc định thì Paypal đã tạo 2 tài khoản test rồi: https://developer.paypal.com/developer/accounts . Một tài khoản cho chủ kinh doanh, 1 tài khoản cho người mua
+- Để enalbe việc thanh toán thực tế: tạo các button (add_to_cart, checkout_cart ...) link tài khoản ngân hàng vào
