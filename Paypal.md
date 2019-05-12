@@ -25,3 +25,5 @@ production:
 ```
 
 - Để enalbe việc thanh toán thực tế: tạo các button (add_to_cart, checkout_cart ...) link tài khoản ngân hàng vào
+
+- Dùng ngrok để faker server để Paypal có thể gọi call back url 
