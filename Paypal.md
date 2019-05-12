@@ -27,3 +27,4 @@ production:
 - Để enalbe việc thanh toán thực tế: tạo các button (add_to_cart, checkout_cart ...) link tài khoản ngân hàng vào
 
 - Dùng ngrok để faker server để Paypal có thể gọi call back url :  https://dashboard.ngrok.com/get-started
+- Cách thức chạy của Paypal là: Tạo 1 đối tượng PayPalPayment mới sau đó lấy url của đối tượng đó, và đưa user tới paypal theo url đó , user thực hiện authenticate, nếu authenticate thành công, Paypal redirect back url của site đã được config sẵn, site nhận request từ paypal và sẽ thực hiện việc call api để execute việc thanh toán 
